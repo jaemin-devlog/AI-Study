@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+<title id="title">교사 강요와 추론 비교</title><desc id="desc">이전 예측이 틀렸을 때 학습은 이전 정답을 사용하고 추론은 이전 예측을 사용한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="468" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<text x="450" y="33" fill="#eee" font-size="20" font-weight="700">첫 시점에서 잘못된 토큰 We를 예측한 경우</text>
+<rect x="25" y="55" width="405" height="78" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="227.5" y="90" fill="#1b5143" font-size="21" font-weight="700">학습 · Teacher Forcing</text><text x="227.5" y="115" fill="#305a4d" font-size="17">두 번째 입력은 이전 정답 I</text>
+<rect x="470" y="55" width="405" height="78" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="672.5" y="90" fill="#214465" font-size="21" font-weight="700">추론 · Autoregressive</text><text x="672.5" y="115" fill="#305a4d" font-size="17">두 번째 입력은 이전 예측 We</text>
+<path d="M 227 133 V 161" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 672 133 V 161" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="166" width="405" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="227.5" y="197" fill="#f4f4f4" font-size="21" font-weight="700">첫 입력 BOS → 예측 We</text><text x="227.5" y="222" fill="#c9c9c9" font-size="17">이번 정답 I</text>
+<rect x="470" y="166" width="405" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="672.5" y="197" fill="#f4f4f4" font-size="21" font-weight="700">첫 입력 BOS → 예측 We</text><text x="672.5" y="222" fill="#c9c9c9" font-size="17">정답 없이 토큰 생성</text>
+<path d="M 227 236 V 266" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 672 236 V 266" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="271" width="405" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="227.5" y="302" fill="#f4f4f4" font-size="21" font-weight="700">다음 입력 I</text><text x="227.5" y="327" fill="#c9c9c9" font-size="17">이전 정답</text>
+<rect x="470" y="271" width="405" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="672.5" y="302" fill="#f4f4f4" font-size="21" font-weight="700">다음 입력 We</text><text x="672.5" y="327" fill="#c9c9c9" font-size="17">이전 예측</text>
+<path d="M 227 341 V 371" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 672 341 V 371" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="376" width="405" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="227.5" y="407" fill="#f4f4f4" font-size="21" font-weight="700">다음 정답 eat과 손실 계산</text><text x="227.5" y="432" fill="#c9c9c9" font-size="17">Encoder와 Decoder 학습</text>
+<rect x="470" y="376" width="405" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="672.5" y="407" fill="#f4f4f4" font-size="21" font-weight="700">다음 토큰 예측</text><text x="672.5" y="432" fill="#c9c9c9" font-size="17">EOS 또는 최대 길이까지 반복</text>
+</g></svg>

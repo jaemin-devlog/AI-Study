@@ -228,7 +228,7 @@ $$
 RNN, LSTM, GRU는 시퀀스의 정보를 순서대로 처리하고 Hidden State로 전달
 
 → 입력 시퀀스를 읽은 뒤 길이가 다른 출력 시퀀스는 어떻게 생성할 수 있을까?\
-→ Seq2Seq (Sequence-to-Sequence) 등장
+→ [Seq2Seq (Sequence-to-Sequence)](04-Seq2Seq.md) 등장
 
 ## 참고 자료
 

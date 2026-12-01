@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="606" viewBox="0 0 900 606" role="img" aria-labelledby="title desc">
+<title id="title">기본 Seq2Seq 전체 흐름</title><desc id="desc">인코더가 입력을 읽은 최종 상태를 디코더 초기 상태로 전달하고 디코더가 다음 토큰 확률을 계산하여 출력을 생성한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="604" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="20" width="850" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="49" fill="#f4f4f4" font-size="21" font-weight="700">입력 문장</text><text x="450" y="74" fill="#c9c9c9" font-size="17">나는 / 사과를 / 먹는다</text>
+<path d="M 450 86 V 111" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="116" width="850" height="70" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="450" y="147" fill="#1b5143" font-size="21" font-weight="700">Encoder · LSTM</text><text x="450" y="172" fill="#305a4d" font-size="17">원문을 순서대로 읽으며 Hidden State와 Cell State 갱신</text>
+<path d="M 450 186 V 211" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="216" width="850" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="247" fill="#f4f4f4" font-size="21" font-weight="700">마지막 상태 전달</text><text x="450" y="272" fill="#c9c9c9" font-size="17">인코더 최종 (h, c) → 디코더 초기 (h, c)</text>
+<path d="M 450 286 V 311" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="316" width="850" height="70" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="347" fill="#214465" font-size="21" font-weight="700">Decoder · LSTM</text><text x="450" y="372" fill="#305a4d" font-size="17">시작 토큰과 전달받은 상태에서 출력 생성</text>
+<path d="M 450 386 V 411" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="416" width="850" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="447" fill="#f4f4f4" font-size="21" font-weight="700">Linear + Softmax</text><text x="450" y="472" fill="#c9c9c9" font-size="17">현재 Hidden State → 출력 어휘별 다음 토큰 확률</text>
+<path d="M 450 486 V 511" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="516" width="850" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="545" fill="#f4f4f4" font-size="21" font-weight="700">출력 문장</text><text x="450" y="570" fill="#c9c9c9" font-size="17">I / eat / apples / EOS</text>
+</g></svg>
