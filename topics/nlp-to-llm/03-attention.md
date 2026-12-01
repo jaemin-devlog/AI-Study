@@ -121,4 +121,4 @@ Cross-Attention은 목표 두 위치가 원문 세 위치를 보는 $2\times3$ �
 
 </details>
 
-[← 순차 데이터 처리](02-sequences.md) · [과정 목차](README.md) · [다음 장 · 문맥 표현과 사전학습 →](04-pretraining.md)
+[← 순차 데이터 처리](02-sequences/README.md) · [과정 목차](README.md) · [다음 장 · 문맥 표현과 사전학습 →](04-pretraining.md)
