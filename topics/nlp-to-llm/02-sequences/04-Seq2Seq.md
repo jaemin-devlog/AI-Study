@@ -139,11 +139,9 @@ Encoder에서 전달받은 상태와 이전 출력 토큰을 이용하여 출력
 **핵심 원리**\
 입력 시퀀스와 이전 출력 토큰들을 조건으로 다음 출력 토큰의 확률 계산
 
-$$
-P(y_1,\ldots,y_T \mid x)
-=
-\prod_{t=1}^{T} P(y_t \mid x, y_1,\ldots,y_{t-1})
-$$
+```math
+P(y_1,\ldots,y_T \mid x) = \prod_{t=1}^{T} P(y_t \mid x, y_1,\ldots,y_{t-1})
+```
 
 - $x$는 입력 시퀀스
 - $y_t$는 시점 $t$의 정답 출력 토큰
