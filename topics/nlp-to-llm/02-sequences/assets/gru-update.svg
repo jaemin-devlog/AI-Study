@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" role="img" aria-labelledby="title desc">
+<title id="title">업데이트 게이트의 상태 결합</title>
+<desc id="desc">이전 상태에 업데이트 게이트를 곱하고 후보 상태에 1에서 업데이트 게이트를 뺀 값을 곱한 뒤 더한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="424" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="25" width="850" height="68" rx="10" fill="#303030" stroke="#444"/><text x="450" y="55" fill="#f4f4f4" font-size="21" font-weight="700">업데이트 게이트 · zₜ</text><text x="450" y="81" fill="#c9c9c9" font-size="17">이전 상태의 유지 비율</text>
+<path d="M 450 93 V 115" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 225 115 H 675" stroke="#bfc5c3" stroke-width="2"/>
+<path d="M 225 115 V 144" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 675 115 V 144" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="150" width="390" height="80" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="225" y="186" fill="#1b5143" font-size="21" font-weight="700">이전 Hidden State</text><text x="225" y="212" fill="#305a4d" font-size="17">zₜ ⊙ hₜ₋₁</text>
+<rect x="480" y="150" width="390" height="80" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="675" y="186" fill="#214465" font-size="21" font-weight="700">후보 Hidden State</text><text x="675" y="212" fill="#305a4d" font-size="17">(1 − zₜ) ⊙ nₜ</text>
+<path d="M 225 230 V 265 H 410" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 675 230 V 265 H 490" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="450" cy="265" r="30" fill="#f1dfc5"/><text x="450" y="273" font-size="28" font-weight="700" fill="#735133">+</text>
+<path d="M 450 295 V 325" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="170" y="330" width="560" height="72" rx="10" fill="#303030" stroke="#444"/><text x="450" y="362" fill="#f4f4f4" font-size="21" font-weight="700">현재 Hidden State · hₜ</text><text x="450" y="388" fill="#c9c9c9" font-size="17">두 값의 원소별 합</text>
+</g></svg>

@@ -253,6 +253,6 @@ $$
 LSTM은 Cell State와 3개의 Gate를 이용하여 RNN의 장기 의존성 문제를 완화했지만, 내부 구조가 복잡하고 연산량이 증가
 
 → 별도의 Cell State 없이 더 간결한 Gate 구조로 장기 의존성 문제를 완화할 수 없을까?\
-→ GRU (Gated Recurrent Unit) 등장
+→ [GRU (Gated Recurrent Unit)](03-GRU.md) 등장
 
 [← RNN](01-RNN.md) · [STEP 2 목차](README.md) · [과정 목차](../README.md)

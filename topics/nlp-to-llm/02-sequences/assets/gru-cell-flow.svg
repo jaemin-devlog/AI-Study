@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="630" viewBox="0 0 900 630" role="img" aria-labelledby="title desc">
+<title id="title">GRU 셀의 전체 흐름</title>
+<desc id="desc">현재 입력과 이전 상태로 리셋 및 업데이트 게이트를 계산하고, 리셋 게이트로 후보를 만든 뒤 업데이트 게이트를 사용하여 이전 상태와 결합한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="628" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="24" width="850" height="70" rx="10" fill="#303030" stroke="#444"/><text x="450" y="55" fill="#f4f4f4" font-size="21" font-weight="700">현재 입력과 이전 Hidden State</text><text x="450" y="81" fill="#c9c9c9" font-size="17">xₜ  /  hₜ₋₁</text>
+<path d="M 450 94 V 117" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 230 117 H 670" stroke="#bfc5c3" stroke-width="2"/>
+<path d="M 230 117 V 145" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 670 117 V 145" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="55" y="150" width="350" height="90" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="230" y="191" fill="#1b5143" font-size="21" font-weight="700">Reset Gate · rₜ</text><text x="230" y="217" fill="#305a4d" font-size="17">후보 계산에 이전 상태를 얼마나 사용할까?</text>
+<rect x="495" y="150" width="350" height="90" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="670" y="191" fill="#1b5143" font-size="21" font-weight="700">Update Gate · zₜ</text><text x="670" y="217" fill="#305a4d" font-size="17">이전 상태를 얼마나 유지할까?</text>
+<path d="M 230 240 V 270" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="55" y="275" width="350" height="82" rx="10" fill="#303030" stroke="#444"/><text x="230" y="312" fill="#f4f4f4" font-size="21" font-weight="700">Candidate Hidden State · nₜ</text><text x="230" y="338" fill="#c9c9c9" font-size="17">현재 입력과 조절된 이전 정보로 계산</text>
+<path d="M 230 357 V 410" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 670 240 V 410" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="55" y="415" width="790" height="90" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="456" fill="#214465" font-size="21" font-weight="700">Hidden State 갱신</text><text x="450" y="482" fill="#305a4d" font-size="17">hₜ = zₜ ⊙ hₜ₋₁ + (1 − zₜ) ⊙ nₜ</text>
+<path d="M 450 505 V 535" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="170" y="540" width="560" height="66" rx="10" fill="#303030" stroke="#444"/><text x="450" y="569" fill="#f4f4f4" font-size="21" font-weight="700">다음 시점으로 전달</text><text x="450" y="595" fill="#c9c9c9" font-size="17">hₜ</text>
+</g></svg>
