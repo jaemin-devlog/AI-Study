@@ -82,8 +82,8 @@ Query와 Key의 내적 점수를 조절하고, Softmax로 계산한 가중치로
 6. 각 Query 위치의 Attention Output 생성
 
 ```math
-\operatorname{Attention}(Q,K,V)
-= \operatorname{softmax}\left(\frac{QK^{\mathsf T}}{\sqrt{d_k}} + M\right)V
+\mathrm{Attention}(Q,K,V)
+= \mathrm{softmax}\left(\frac{QK^{\mathsf T}}{\sqrt{d_k}} + M\right)V
 ```
 
 - $d_k$는 Query와 Key의 특징 차원
