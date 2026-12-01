@@ -8,5 +8,6 @@
 | 2 | [Bahdanau Attention](02-Bahdanau-Attention.md) | 양방향 Encoder, 가산 어텐션, 정렬과 번역의 공동 학습 및 번역 실험 |
 | 3 | [Transformer](03-Transformer.md) | Self-Attention, 멀티헤드, 위치 인코딩, 인코더–디코더와 번역 실험 |
 | 4 | [ELMo와 BERT](04-ELMo와-BERT.md) | 문맥 기반 임베딩, MLM과 NSP, 미세조정 및 제거 실험 |
+| 5 | [GPT-1](05-GPT-1.md) | 생성적 사전학습, Decoder-only 구조, 태스크별 미세조정과 실험 |
 
 [전체 공부 기록](../../README.md) | [NLP 목차](../nlp/README.md)
