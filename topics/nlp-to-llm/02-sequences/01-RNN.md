@@ -107,6 +107,6 @@ $$
 RNN은 이전 정보를 기억할 수 있지만, 모든 정보를 하나의 Hidden State를 통해 전달하기 때문에 장기 기억에 한계가 존재
 
 → 중요한 정보는 장기간 유지하고 불필요한 정보는 제거할 수 없을까?\
-→ LSTM (Long Short-Term Memory) 등장
+→ [LSTM (Long Short-Term Memory)](02-LSTM.md) 등장
 
 [STEP 2 목차](README.md) · [과정 목차](../README.md)

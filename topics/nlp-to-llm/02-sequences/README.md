@@ -1,7 +1,8 @@
 # STEP 2. 순차 데이터 처리
 
 - [RNN](01-RNN.md)
-- LSTM · GRU · Seq2Seq — 개별 정리 예정
+- [LSTM](02-LSTM.md)
+- GRU · Seq2Seq — 개별 정리 예정
 - [순차 데이터 처리 요약](../02-sequences.md)
 
 [과정 목차](../README.md)
