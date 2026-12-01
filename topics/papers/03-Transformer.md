@@ -61,7 +61,7 @@ $$
 논문은 Query와 Key의 내적으로 관련성을 계산하고, 그 결과로 Value를 결합함.
 
 $$
-\operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^{\mathsf T}}{\sqrt{d_k}}\right)V
+\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\left(\frac{QK^{\mathsf T}}{\sqrt{d_k}}\right)V
 $$
 
 `d_k`는 Query와 Key 벡터의 차원임. Mask가 필요한 경우 Softmax 전에 점수에 적용함.
