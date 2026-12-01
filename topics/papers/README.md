@@ -5,5 +5,6 @@
 | 순서 | 학습 내용 | 핵심 내용 |
 | --- | --- | --- |
 | 1 | [Word2Vec과 LSTM 기반 Seq2Seq](01-Word2Vec과-LSTM-기반-Seq2Seq.md) | CBOW와 Skip-gram, 인코더–디코더, 교사 강요, 입력 역순과 번역 실험 |
+| 3 | [Transformer](03-Transformer.md) | Self-Attention, 멀티헤드, 위치 인코딩, 인코더–디코더와 번역 실험 |
 
 [전체 공부 기록](../../README.md) | [NLP 목차](../nlp/README.md)
