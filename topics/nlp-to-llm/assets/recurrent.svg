@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="624" viewBox="0 0 900 624" role="img" aria-labelledby="title desc">
+  <title id="title">순환 셀의 선택과 LSTM 기반 Seq2Seq</title>
+  <desc id="desc">세 순환 셀은 대안이다. LSTM을 선택한 번역 예에서는 인코더의 최종 상태를 디코더에 전달한다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#bdbdbd" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="622" rx="17" fill="#101010" stroke="#444"/>
+  <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', sans-serif" text-anchor="middle">
+  <g>
+    <rect x="22" y="22" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="56" fill="#f5f5f5" font-size="23" font-weight="700">순차 입력</text>
+    <text x="450" y="83" fill="#d1d1d1" font-size="18">나는 → 사과를 → 먹는다</text>
+  </g>
+  <path d="M 450 102 V 134" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="138" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="172" fill="#f5f5f5" font-size="23" font-weight="700">순환 셀</text>
+    <text x="450" y="199" fill="#d1d1d1" font-size="18">시점마다 현재 토큰 벡터와 이전 상태를 결합</text>
+  </g>
+  <path d="M 450 218 V 248 M 160 248 H 740" fill="none" stroke="#bdbdbd" stroke-width="2"/>
+  <path d="M 160 248 V 274" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 248 V 274" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 740 248 V 274" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="278" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="160" y="312" fill="#f5f5f5" font-size="23" font-weight="700">기본 RNN</text>
+    <text x="160" y="339" fill="#d1d1d1" font-size="18">은닉 상태 h 갱신</text>
+  </g>
+  <g>
+    <rect x="312" y="278" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="450" y="312" fill="#f5f5f5" font-size="23" font-weight="700">LSTM</text>
+    <text x="450" y="339" fill="#d1d1d1" font-size="18">셀 상태 c와 은닉 상태 h</text>
+  </g>
+  <g>
+    <rect x="602" y="278" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="740" y="312" fill="#f5f5f5" font-size="23" font-weight="700">GRU</text>
+    <text x="740" y="339" fill="#d1d1d1" font-size="18">두 게이트로 은닉 상태 갱신</text>
+  </g>
+  <path d="M 450 358 V 402" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="406" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="440" fill="#f5f5f5" font-size="23" font-weight="700">LSTM 기반 Seq2Seq 예시</text>
+    <text x="450" y="467" fill="#d1d1d1" font-size="18">인코더의 마지막 상태 (h, c) → 디코더의 초기 상태</text>
+  </g>
+  <path d="M 450 486 V 518" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="522" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="556" fill="#f5f5f5" font-size="23" font-weight="700">Decoder</text>
+    <text x="450" y="583" fill="#d1d1d1" font-size="18">시작 토큰 → I → eat → apples → 종료 토큰</text>
+  </g>
+  </g>
+</svg>

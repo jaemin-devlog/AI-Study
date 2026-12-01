@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="614" viewBox="0 0 900 614" role="img" aria-labelledby="title desc">
+  <title id="title">텍스트에서 세 가지 표현으로</title>
+  <desc id="desc">토큰을 ID에 연결한 뒤 원핫, 빈도, 학습된 단어 벡터로 분기한다. 빈도와 문서 빈도를 이용해 TF-IDF를 계산한다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#bdbdbd" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="612" rx="17" fill="#101010" stroke="#444"/>
+  <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', sans-serif" text-anchor="middle">
+  <g>
+    <rect x="22" y="22" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="56" fill="#f5f5f5" font-size="23" font-weight="700">자연어 (Text)</text>
+    <text x="450" y="83" fill="#d1d1d1" font-size="18">나는 사과를 먹는다</text>
+  </g>
+  <path d="M 450 102 V 134" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="138" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="172" fill="#f5f5f5" font-size="23" font-weight="700">Tokenization</text>
+    <text x="450" y="199" fill="#d1d1d1" font-size="18">나는  /  사과를  /  먹는다</text>
+  </g>
+  <path d="M 450 218 V 250" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="254" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="288" fill="#f5f5f5" font-size="23" font-weight="700">Vocabulary</text>
+    <text x="450" y="315" fill="#d1d1d1" font-size="18">나는 → 0     ·     사과를 → 1     ·     먹는다 → 2</text>
+  </g>
+  <path d="M 450 334 V 365 M 160 365 H 740" fill="none" stroke="#bdbdbd" stroke-width="2"/>
+  <path d="M 160 365 V 392" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 365 V 392" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 740 365 V 392" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="396" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="160" y="430" fill="#f5f5f5" font-size="23" font-weight="700">One-hot Encoding</text>
+    <text x="160" y="457" fill="#d1d1d1" font-size="18">토큰마다 한 위치에 1</text>
+  </g>
+  <g>
+    <rect x="312" y="396" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="450" y="430" fill="#f5f5f5" font-size="23" font-weight="700">Bag of Words</text>
+    <text x="450" y="457" fill="#d1d1d1" font-size="18">문서마다 토큰 횟수 집계</text>
+  </g>
+  <g>
+    <rect x="602" y="396" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="740" y="430" fill="#f5f5f5" font-size="23" font-weight="700">Word2Vec</text>
+    <text x="740" y="457" fill="#d1d1d1" font-size="18">주변 단어로 임베딩 학습</text>
+  </g>
+  <path d="M 450 476 V 508" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="312" y="512" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="450" y="546" fill="#f5f5f5" font-size="23" font-weight="700">TF-IDF</text>
+    <text x="450" y="573" fill="#d1d1d1" font-size="18">빈도에 문서 희소성 반영</text>
+  </g>
+  </g>
+</svg>

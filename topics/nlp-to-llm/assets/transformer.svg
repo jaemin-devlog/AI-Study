@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="728" viewBox="0 0 900 728" role="img" aria-labelledby="title desc">
+  <title id="title">원래 Transformer의 두 입력과 교차 어텐션</title>
+  <desc id="desc">양쪽에서 임베딩에 위치 정보를 더한다. 디코더는 목표 접두사와 인코더의 출력을 참조한다. 각 인코더 FFN 뒤에도 Add &amp; Norm이 있다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#bdbdbd" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="726" rx="17" fill="#101010" stroke="#444"/>
+  <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', sans-serif" text-anchor="middle">
+  <g>
+    <rect x="22" y="22" width="410" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="227" y="56" fill="#f5f5f5" font-size="23" font-weight="700">원문 토큰</text>
+    <text x="227" y="83" fill="#d1d1d1" font-size="18">나는 / 사과를 / 먹는다</text>
+  </g>
+  <g>
+    <rect x="468" y="22" width="410" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="673" y="56" fill="#f5f5f5" font-size="23" font-weight="700">목표 토큰을 한 칸 이동</text>
+    <text x="673" y="83" fill="#d1d1d1" font-size="18">&lt;시작&gt; / I / eat / apples</text>
+  </g>
+  <path d="M 227 102 V 138" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 673 102 V 138" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="142" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="227" y="176" fill="#f5f5f5" font-size="23" font-weight="700">임베딩 + 위치 인코딩</text>
+    <text x="227" y="203" fill="#d1d1d1" font-size="18">원문 순서 반영</text>
+  </g>
+  <g>
+    <rect x="468" y="142" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="673" y="176" fill="#f5f5f5" font-size="23" font-weight="700">임베딩 + 위치 인코딩</text>
+    <text x="673" y="203" fill="#d1d1d1" font-size="18">목표 문장 순서 반영</text>
+  </g>
+  <path d="M 227 222 V 258" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 673 222 V 258" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="262" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="227" y="296" fill="#f5f5f5" font-size="23" font-weight="700">Encoder 블록 × N</text>
+    <text x="227" y="323" fill="#d1d1d1" font-size="18">Self-Attention과 FFN 뒤에 Add &amp; Norm</text>
+  </g>
+  <g>
+    <rect x="468" y="262" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="673" y="296" fill="#f5f5f5" font-size="23" font-weight="700">Decoder의 첫 하위층</text>
+    <text x="673" y="323" fill="#d1d1d1" font-size="18">Masked Self-Attention → Add &amp; Norm</text>
+  </g>
+  <path d="M 227 342 V 382" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 673 342 V 382" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="386" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="227" y="420" fill="#f5f5f5" font-size="23" font-weight="700">Encoder 출력</text>
+    <text x="227" y="447" fill="#d1d1d1" font-size="18">원문 각 위치의 문맥 표현</text>
+  </g>
+  <g>
+    <rect x="468" y="386" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="673" y="420" fill="#f5f5f5" font-size="23" font-weight="700">Cross-Attention</text>
+    <text x="673" y="447" fill="#d1d1d1" font-size="18">Q는 디코더에서, K와 V는 원문에서</text>
+  </g>
+  <path d="M 432 426 H 464" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 673 466 V 502" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="468" y="506" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="673" y="540" fill="#f5f5f5" font-size="23" font-weight="700">디코더 블록 마무리</text>
+    <text x="673" y="567" fill="#d1d1d1" font-size="18">Add &amp; Norm → FFN → Add &amp; Norm</text>
+  </g>
+  <path d="M 673 586 V 622" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="468" y="626" width="410" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="673" y="660" fill="#f5f5f5" font-size="23" font-weight="700">Linear + Softmax</text>
+    <text x="673" y="687" fill="#d1d1d1" font-size="18">마지막 디코더 층에서 다음 토큰 분포</text>
+  </g>
+  </g>
+</svg>

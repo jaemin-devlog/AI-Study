@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="768" viewBox="0 0 900 768" role="img" aria-labelledby="title desc">
+  <title id="title">한 헤드의 계산에서 멀티헤드 결합까지</title>
+  <desc id="desc">Query와 Key로 가중치를 구한다. Value는 별도 경로로 가중합에 들어간다. 각 헤드의 결과를 결합한다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#bdbdbd" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="766" rx="17" fill="#101010" stroke="#444"/>
+  <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', sans-serif" text-anchor="middle">
+  <g>
+    <rect x="22" y="22" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="56" fill="#f5f5f5" font-size="23" font-weight="700">입력 표현 X</text>
+    <text x="450" y="83" fill="#d1d1d1" font-size="18">각 행은 한 위치의 토큰 벡터</text>
+  </g>
+  <path d="M 450 102 V 132 M 160 132 H 740" fill="none" stroke="#bdbdbd" stroke-width="2"/>
+  <path d="M 160 132 V 158" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 132 V 158" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 740 132 V 158" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="162" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="160" y="196" fill="#f5f5f5" font-size="23" font-weight="700">Query</text>
+    <text x="160" y="223" fill="#d1d1d1" font-size="18">어떤 정보를 찾을까?</text>
+  </g>
+  <g>
+    <rect x="312" y="162" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="450" y="196" fill="#f5f5f5" font-size="23" font-weight="700">Key</text>
+    <text x="450" y="223" fill="#d1d1d1" font-size="18">어떤 질문과 잘 맞을까?</text>
+  </g>
+  <g>
+    <rect x="602" y="162" width="276" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="740" y="196" fill="#f5f5f5" font-size="23" font-weight="700">Value</text>
+    <text x="740" y="223" fill="#d1d1d1" font-size="18">어떤 정보를 전달할까?</text>
+  </g>
+  <path d="M 160 242 V 270 H 302" fill="none" stroke="#bdbdbd" stroke-width="2"/>
+  <path d="M 450 242 V 270 H 302" fill="none" stroke="#bdbdbd" stroke-width="2"/>
+  <path d="M 302 270 V 294" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="298" width="560" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="302" y="332" fill="#f5f5f5" font-size="23" font-weight="700">Scaled Dot-Product</text>
+    <text x="302" y="359" fill="#d1d1d1" font-size="18">Q와 K의 내적을 √dₖ로 나누기</text>
+  </g>
+  <path d="M 302 378 V 410" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="414" width="560" height="80" rx="12" fill="#161616" stroke="#545454"/>
+    <text x="302" y="448" fill="#f5f5f5" font-size="23" font-weight="700">Masking → Softmax</text>
+    <text x="302" y="475" fill="#d1d1d1" font-size="18">허용된 Key 위치에 가중치 배분</text>
+  </g>
+  <path d="M 302 494 V 546" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 740 242 V 546" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="550" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="584" fill="#f5f5f5" font-size="23" font-weight="700">가중합</text>
+    <text x="450" y="611" fill="#d1d1d1" font-size="18">각 Query 위치에서 가중치 × Value를 합산</text>
+  </g>
+  <path d="M 450 630 V 662" fill="none" stroke="#bdbdbd" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="22" y="666" width="856" height="80" rx="12" fill="#303030" stroke="#393939"/>
+    <text x="450" y="700" fill="#f5f5f5" font-size="23" font-weight="700">Multi-Head Attention</text>
+    <text x="450" y="727" fill="#d1d1d1" font-size="18">여러 헤드가 위 계산을 수행 → 결과를 이어 붙이고 선형 변환</text>
+  </g>
+  </g>
+</svg>
