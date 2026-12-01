@@ -208,7 +208,7 @@ P(y_1,\ldots,y_T \mid x) = \prod_{t=1}^{T} P(y_t \mid x, y_1,\ldots,y_{t-1})
 기본 Seq2Seq는 Encoder의 최종 상태를 이용하여 입력 정보를 Decoder에 전달
 
 → 출력 토큰마다 필요한 입력 위치를 다시 살펴볼 수 없을까?\
-→ [Bahdanau Attention](../../papers/02-Bahdanau-Attention.md) 등장
+→ [Bahdanau Attention](../03-문맥-관계-계산/01-Bahdanau-Attention.md) 등장
 
 ## 참고 자료
 

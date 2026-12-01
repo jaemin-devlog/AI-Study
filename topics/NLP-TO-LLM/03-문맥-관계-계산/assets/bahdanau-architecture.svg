@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-labelledby="title desc">
+<title id="title">Bahdanau Attention의 Encoder–Decoder 정보 흐름</title><desc id="desc">입력 문장의 양방향 인코더 표현과 이전 디코더 상태로 점수와 가중치를 계산한다. 표현들을 가중합한 문맥 벡터와 이전 출력으로 디코더가 다음 토큰을 예측한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="758" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="25" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="56" fill="#f4f4f4" font-size="21" font-weight="700">입력 문장</text><text x="220" y="81" fill="#c9c9c9" font-size="16">나는 / 사과를 / 먹는다</text>
+<rect x="475" y="25" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="670" y="56" fill="#f4f4f4" font-size="21" font-weight="700">이전 Decoder 상태</text><text x="670" y="81" fill="#c9c9c9" font-size="16">이전까지 생성한 문맥 · sᵢ₋₁</text>
+<path d="M 220 95 V 125" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="130" width="390" height="70" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="220" y="161" fill="#1b5143" font-size="21" font-weight="700">양방향 Encoder</text><text x="220" y="186" fill="#305a4d" font-size="16">각 위치에서 앞뒤 정보 결합</text>
+<path d="M 220 200 V 230" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="235" width="390" height="80" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="271" fill="#f4f4f4" font-size="21" font-weight="700">입력 위치별 표현</text><text x="220" y="296" fill="#c9c9c9" font-size="16">h₁ · h₂ · h₃</text>
+<path d="M 415 275 H 470" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 670 95 V 230" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="475" y="235" width="390" height="80" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="670" y="271" fill="#1b5143" font-size="21" font-weight="700">Alignment Score</text><text x="670" y="296" fill="#305a4d" font-size="16">이전 Decoder 상태와 각 표현 비교</text>
+<path d="M 670 315 V 345" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="475" y="350" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="670" y="381" fill="#f4f4f4" font-size="21" font-weight="700">Softmax</text><text x="670" y="406" fill="#c9c9c9" font-size="16">입력 위치별 Attention Weight</text>
+<path d="M 670 420 V 450" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 220 315 V 485 H 470" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="475" y="455" width="390" height="70" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="670" y="486" fill="#214465" font-size="21" font-weight="700">Context Vector</text><text x="670" y="511" fill="#305a4d" font-size="16">입력 위치별 표현을 가중합</text>
+<path d="M 670 525 V 555" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="475" y="560" width="390" height="70" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="670" y="591" fill="#214465" font-size="21" font-weight="700">Decoder 상태 갱신</text><text x="670" y="616" fill="#305a4d" font-size="16">이전 상태 · 이전 출력 · Context 결합</text>
+<rect x="25" y="560" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="591" fill="#f4f4f4" font-size="21" font-weight="700">이전 출력 토큰</text><text x="220" y="616" fill="#c9c9c9" font-size="16">학습: 이전 정답 / 추론: 이전 예측</text>
+<path d="M 415 595 H 470" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 865 60 H 890 V 595 H 870" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 670 630 V 660" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 865 490 H 880 V 700 H 870" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 220 630 V 700 H 470" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="475" y="665" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="670" y="696" fill="#f4f4f4" font-size="21" font-weight="700">출력 토큰 확률</text><text x="670" y="721" fill="#c9c9c9" font-size="16">상태 · Context · 이전 출력 반영</text>
+</g></svg>

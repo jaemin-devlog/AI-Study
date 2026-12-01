@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="575" viewBox="0 0 900 575" role="img" aria-labelledby="title desc">
+<title id="title">멀티헤드 어텐션의 계산 흐름</title><desc id="desc">동일한 입력을 두 헤드의 서로 다른 투영으로 표현하고 각 헤드에서 어텐션을 계산하여 결과를 이어 붙인 뒤 출력 투영을 적용한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="573" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="24" width="850" height="70" rx="10" fill="#303030" stroke="#444"/><text x="450" y="55" fill="#f4f4f4" font-size="21" font-weight="700">같은 입력 표현 X</text><text x="450" y="81" fill="#c9c9c9" font-size="17">토큰 3개 × 모델 차원 4  →  (3, 4)</text>
+<path d="M 450 94 V 119" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 228 119 H 672" stroke="#bfc5c3" stroke-width="2"/>
+<path d="M 228 119 V 149" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 672 119 V 149" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="38" y="154" width="380" height="74" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="228" y="187" fill="#1b5143" font-size="21" font-weight="700">Head 1 · Q₁ / K₁ / V₁</text><text x="228" y="213" fill="#305a4d" font-size="17">각 투영 행렬 (4, 2)  →  (3, 2)</text>
+<rect x="482" y="154" width="380" height="74" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="672" y="187" fill="#1b5143" font-size="21" font-weight="700">Head 2 · Q₂ / K₂ / V₂</text><text x="672" y="213" fill="#305a4d" font-size="17">각 투영 행렬 (4, 2)  →  (3, 2)</text>
+<path d="M 228 228 V 253" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 672 228 V 253" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="38" y="258" width="380" height="74" rx="10" fill="#303030" stroke="#444"/><text x="228" y="291" fill="#f4f4f4" font-size="21" font-weight="700">Scaled Dot-Product Attention</text><text x="228" y="317" fill="#c9c9c9" font-size="17">필요한 마스크 적용 후 가중합  →  (3, 2)</text>
+<rect x="482" y="258" width="380" height="74" rx="10" fill="#303030" stroke="#444"/><text x="672" y="291" fill="#f4f4f4" font-size="21" font-weight="700">Scaled Dot-Product Attention</text><text x="672" y="317" fill="#c9c9c9" font-size="17">필요한 마스크 적용 후 가중합  →  (3, 2)</text>
+<path d="M 228 332 V 367" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 672 332 V 367" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="38" y="372" width="824" height="74" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="405" fill="#214465" font-size="21" font-weight="700">Concat · 특징 축으로 연결</text><text x="450" y="431" fill="#305a4d" font-size="17">(3, 2)와 (3, 2)를 이어 붙임  →  (3, 4)</text>
+<path d="M 450 446 V 471" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="38" y="476" width="824" height="74" rx="10" fill="#303030" stroke="#444"/><text x="450" y="509" fill="#f4f4f4" font-size="21" font-weight="700">Output Projection · Wᴼ</text><text x="450" y="535" fill="#c9c9c9" font-size="17">(3, 4)에 출력 가중치 (4, 4) 적용  →  (3, 4)</text>
+</g></svg>

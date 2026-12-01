@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="884" viewBox="0 0 900 884" role="img" aria-labelledby="title desc">
+<title id="title">Transformer 인코더와 디코더</title><desc id="desc">원문 토큰은 인코더에서 문맥 표현을 만들고, 디코더는 앞선 출력과 인코더의 키와 값을 교차 어텐션에서 참조한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="882" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<text x="220" y="35" fill="#eee" font-size="21" font-weight="700">Encoder</text><text x="680" y="35" fill="#eee" font-size="21" font-weight="700">Decoder</text>
+<rect x="25" y="55" width="390" height="64" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="83" fill="#f4f4f4" font-size="20" font-weight="700">입력 문장</text><text x="220" y="107" fill="#c9c9c9" font-size="16">나는 / 사과를 / 먹는다</text>
+<rect x="485" y="55" width="390" height="64" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="83" fill="#f4f4f4" font-size="20" font-weight="700">출력 문장을 한 칸 이동</text><text x="680" y="107" fill="#c9c9c9" font-size="16">BOS / I / eat / apples</text>
+<path d="M 220 119 V 141" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 119 V 141" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="145" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="176" fill="#f4f4f4" font-size="20" font-weight="700">Embedding + 위치 정보</text><text x="220" y="200" fill="#c9c9c9" font-size="16">원문 토큰과 각 위치 표현</text>
+<rect x="485" y="145" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="176" fill="#f4f4f4" font-size="20" font-weight="700">Embedding + 위치 정보</text><text x="680" y="200" fill="#c9c9c9" font-size="16">목표 토큰과 각 위치 표현</text>
+<path d="M 220 215 V 252" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 215 V 252" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="130" y="244" fill="#b9d8c9" font-size="15">Encoder Block × 6</text><text x="590" y="244" fill="#bad0e4" font-size="15">Decoder Block × 6</text>
+<rect x="25" y="256" width="390" height="66" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="220" y="285" fill="#1b5143" font-size="20" font-weight="700">Multi-Head Self-Attention</text><text x="220" y="309" fill="#305a4d" font-size="16">원문 안의 앞뒤 토큰을 참조</text>
+<rect x="485" y="256" width="390" height="66" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="680" y="285" fill="#214465" font-size="20" font-weight="700">Masked Self-Attention</text><text x="680" y="309" fill="#305a4d" font-size="16">현재와 앞선 출력 위치를 참조</text>
+<path d="M 220 322 V 342" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 322 V 342" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="346" width="390" height="60" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="372" fill="#f4f4f4" font-size="20" font-weight="700">Add &amp; Norm</text><text x="220" y="396" fill="#c9c9c9" font-size="16">잔차 연결과 Layer Normalization</text>
+<rect x="485" y="346" width="390" height="60" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="372" fill="#f4f4f4" font-size="20" font-weight="700">Add &amp; Norm</text><text x="680" y="396" fill="#c9c9c9" font-size="16">잔차 연결과 Layer Normalization</text>
+<path d="M 220 406 V 426" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 406 V 426" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="430" width="390" height="66" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="220" y="459" fill="#1b5143" font-size="20" font-weight="700">FFN</text><text x="220" y="483" fill="#305a4d" font-size="16">각 토큰의 특징을 변환</text>
+<rect x="485" y="430" width="390" height="66" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="680" y="459" fill="#214465" font-size="20" font-weight="700">Cross-Attention</text><text x="680" y="483" fill="#305a4d" font-size="16">Decoder의 Q가 원문 K, V를 참조</text>
+<path d="M 220 496 V 516" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 496 V 516" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="520" width="390" height="60" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="546" fill="#f4f4f4" font-size="20" font-weight="700">Add &amp; Norm</text><text x="220" y="570" fill="#c9c9c9" font-size="16">블록 출력을 다음 블록에 전달</text>
+<rect x="485" y="520" width="390" height="60" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="546" fill="#f4f4f4" font-size="20" font-weight="700">Add &amp; Norm</text><text x="680" y="570" fill="#c9c9c9" font-size="16">교차 어텐션 결과를 정규화</text>
+<path d="M 220 580 V 608" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="612" width="390" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="641" fill="#f4f4f4" font-size="20" font-weight="700">Encoder 최종 출력</text><text x="220" y="665" fill="#c9c9c9" font-size="16">원문 각 위치의 문맥 표현</text>
+<path d="M 415 645 H 450 V 463 H 480" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="447" y="454" fill="#d3d3d3" font-size="14" text-anchor="end">K, V</text>
+<path d="M 680 580 V 608" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="485" y="612" width="390" height="66" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="680" y="641" fill="#214465" font-size="20" font-weight="700">FFN</text><text x="680" y="665" fill="#305a4d" font-size="16">각 토큰의 특징을 변환</text>
+<path d="M 680 678 V 698" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="485" y="702" width="390" height="60" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="728" fill="#f4f4f4" font-size="20" font-weight="700">Add &amp; Norm</text><text x="680" y="752" fill="#c9c9c9" font-size="16">블록 출력을 다음 블록에 전달</text>
+<path d="M 680 762 V 790" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="485" y="794" width="390" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="823" fill="#f4f4f4" font-size="20" font-weight="700">Linear + Softmax</text><text x="680" y="847" fill="#c9c9c9" font-size="16">마지막 Decoder 출력 → 토큰 확률</text>
+</g></svg>

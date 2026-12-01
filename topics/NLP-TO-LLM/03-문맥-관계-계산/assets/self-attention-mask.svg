@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" role="img" aria-labelledby="title desc">
+<title id="title">Causal Mask와 Padding Mask</title>
+<desc id="desc">세 토큰에서 각 행은 자기 자신과 앞의 열을 참조하며 미래 열은 차단한다. 패딩 열도 참조에서 제외한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="578" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="22" width="850" height="74" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="55" fill="#f4f4f4" font-size="21" font-weight="700">Causal Mask · 참조 가능한 위치</text><text x="450" y="80" fill="#c9c9c9" font-size="17">행은 Query / 열은 Key</text>
+<text x="316" y="145" fill="#eee" font-size="20" font-weight="700">나는</text>
+<text x="496" y="145" fill="#eee" font-size="20" font-weight="700">사과를</text>
+<text x="676" y="145" fill="#eee" font-size="20" font-weight="700">먹는다</text>
+<text x="140" y="213" fill="#eee" font-size="20" font-weight="700">나는</text>
+<rect x="240" y="175" width="152" height="66" rx="8" fill="#d9ede3" stroke="#93bdb0"/><text x="316" y="217" fill="#1b5143" font-size="19" font-weight="700">참조 가능</text>
+<rect x="420" y="175" width="152" height="66" rx="8" fill="#303030" stroke="#505050"/><text x="496" y="217" fill="#c7c7c7" font-size="19" font-weight="700">미래 차단</text>
+<rect x="600" y="175" width="152" height="66" rx="8" fill="#303030" stroke="#505050"/><text x="676" y="217" fill="#c7c7c7" font-size="19" font-weight="700">미래 차단</text>
+<text x="140" y="296" fill="#eee" font-size="20" font-weight="700">사과를</text>
+<rect x="240" y="258" width="152" height="66" rx="8" fill="#d9ede3" stroke="#93bdb0"/><text x="316" y="300" fill="#1b5143" font-size="19" font-weight="700">참조 가능</text>
+<rect x="420" y="258" width="152" height="66" rx="8" fill="#d9ede3" stroke="#93bdb0"/><text x="496" y="300" fill="#1b5143" font-size="19" font-weight="700">참조 가능</text>
+<rect x="600" y="258" width="152" height="66" rx="8" fill="#303030" stroke="#505050"/><text x="676" y="300" fill="#c7c7c7" font-size="19" font-weight="700">미래 차단</text>
+<text x="140" y="379" fill="#eee" font-size="20" font-weight="700">먹는다</text>
+<rect x="240" y="341" width="152" height="66" rx="8" fill="#d9ede3" stroke="#93bdb0"/><text x="316" y="383" fill="#1b5143" font-size="19" font-weight="700">참조 가능</text>
+<rect x="420" y="341" width="152" height="66" rx="8" fill="#d9ede3" stroke="#93bdb0"/><text x="496" y="383" fill="#1b5143" font-size="19" font-weight="700">참조 가능</text>
+<rect x="600" y="341" width="152" height="66" rx="8" fill="#d9ede3" stroke="#93bdb0"/><text x="676" y="383" fill="#1b5143" font-size="19" font-weight="700">참조 가능</text>
+<rect x="60" y="445" width="780" height="74" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="478" fill="#f4f4f4" font-size="21" font-weight="700">Padding Mask</text><text x="450" y="503" fill="#c9c9c9" font-size="17">패딩에 해당하는 Key 위치도 참조 대상에서 제외</text>
+<text x="450" y="553" fill="#c9c9c9" font-size="17">두 마스크는 Softmax 전에 적용</text>
+</g>
+</svg>

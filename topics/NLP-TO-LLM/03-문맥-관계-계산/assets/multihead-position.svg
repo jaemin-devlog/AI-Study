@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="title desc">
+<title id="title">위치 정보를 포함한 어텐션 입력</title><desc id="desc">토큰 임베딩에 위치 인코딩을 더하여 순서 정보를 반영한 뒤 멀티헤드 어텐션의 입력으로 전달한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="406" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="28" y="24" width="405" height="78" rx="10" fill="#303030" stroke="#444"/><text x="230.5" y="59" fill="#f4f4f4" font-size="21" font-weight="700">Token Embedding</text><text x="230.5" y="85" fill="#c9c9c9" font-size="17">토큰의 내용 표현</text>
+<rect x="467" y="24" width="405" height="78" rx="10" fill="#303030" stroke="#444"/><text x="669.5" y="59" fill="#f4f4f4" font-size="21" font-weight="700">Positional Encoding</text><text x="669.5" y="85" fill="#c9c9c9" font-size="17">토큰 위치의 정보 표현</text>
+<path d="M 230 102 V 138 H 410" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 670 102 V 138 H 490" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<circle cx="450" cy="138" r="28" fill="#f1dfc5"/><text x="450" y="146" font-size="28" font-weight="700" fill="#735133">+</text>
+<path d="M 450 166 V 196" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="201" width="844" height="74" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="450" y="234" fill="#1b5143" font-size="21" font-weight="700">위치 정보가 포함된 입력</text><text x="450" y="260" fill="#305a4d" font-size="17">같은 차원의 두 벡터를 위치마다 성분별로 더함</text>
+<path d="M 450 275 V 305" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="310" width="844" height="74" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="343" fill="#214465" font-size="21" font-weight="700">Multi-Head Attention</text><text x="450" y="369" fill="#305a4d" font-size="17">위치가 반영된 입력으로 Q, K, V 생성</text>
+</g></svg>
