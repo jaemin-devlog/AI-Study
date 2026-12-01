@@ -109,4 +109,10 @@ RNN은 이전 정보를 기억할 수 있지만, 모든 정보를 하나의 Hidd
 → 중요한 정보는 장기간 유지하고 불필요한 정보는 제거할 수 없을까?\
 → [LSTM (Long Short-Term Memory)](02-LSTM.md) 등장
 
+## 참고 자료
+
+- [Finding Structure in Time — Elman, 1990](https://cogsci.ucsd.edu/~rik/courses/readings/elman90-fsit.pdf)
+- [Backpropagation Through Time: What It Does and How to Do It — Werbos, 1990](https://www.cs.cmu.edu/~bhiksha/courses/deeplearning/Fall.2016/pdfs/Werbos.backprop.pdf)
+- [기존 RNN 학습 노트](../../nlp/11-RNN의-구조와-순차-처리.md)
+
 [STEP 2 목차](README.md) · [과정 목차](../README.md)

@@ -255,4 +255,10 @@ LSTM은 Cell State와 3개의 Gate를 이용하여 RNN의 장기 의존성 문�
 → 별도의 Cell State 없이 더 간결한 Gate 구조로 장기 의존성 문제를 완화할 수 없을까?\
 → [GRU (Gated Recurrent Unit)](03-GRU.md) 등장
 
+## 참고 자료
+
+- [Long Short-Term Memory — Hochreiter and Schmidhuber, 1997](https://people.idsia.ch/~juergen/lstm1997-2024head.pdf)
+- [Learning to Forget: Continual Prediction with LSTM — Gers, Schmidhuber and Cummins, 2000](https://sferics.idsia.ch/pub/juergen/FgGates-NC.pdf)
+- [기존 LSTM과 GRU 학습 노트](../../nlp/13-LSTM과-GRU의-작동-원리.md)
+
 [← RNN](01-RNN.md) · [STEP 2 목차](README.md) · [과정 목차](../README.md)

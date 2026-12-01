@@ -166,4 +166,10 @@
 
 → [STEP 2. 순차 데이터 처리 (RNN · LSTM · GRU · Seq2Seq)](../02-순차-데이터-처리/README.md)
 
+## 참고 자료
+
+- [Efficient Estimation of Word Representations in Vector Space — Mikolov et al., 2013](https://arxiv.org/abs/1301.3781)
+- [기존 Word2Vec 학습 노트](../../nlp/07-Word2Vec의-학습-원리.md)
+- [Word2Vec과 LSTM 기반 Seq2Seq 논문 세미나](../../papers/01-Word2Vec과-LSTM-기반-Seq2Seq.md)
+
 [과정 목차](../README.md)
