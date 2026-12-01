@@ -12,6 +12,7 @@ AI 학습 과정에서 정리한 개념과 실습 기록이다.
 | [딥러닝](topics/deep-learning/README.md) | 신경망 기초와 역전파, CNN, 순차 데이터와 Transformer |
 | [컴퓨터 비전](topics/computer-vision/README.md) | 이미지 데이터, 전처리, 에지 검출, CNN |
 | [NLP](topics/nlp/README.md) | 텍스트 전처리, 문서 분류, 언어모델, 임베딩, 서브워드 토큰화 |
+| [논문 세미나](topics/papers/README.md) | Word2Vec과 LSTM 기반 Seq2Seq의 원리와 실험 |
 
 ## 그림과 참고 자료
 
