@@ -6,5 +6,6 @@
 | --- | --- | --- |
 | 1 | [Word2Vec과 LSTM 기반 Seq2Seq](01-Word2Vec과-LSTM-기반-Seq2Seq.md) | CBOW와 Skip-gram, 인코더–디코더, 교사 강요, 입력 역순과 번역 실험 |
 | 3 | [Transformer](03-Transformer.md) | Self-Attention, 멀티헤드, 위치 인코딩, 인코더–디코더와 번역 실험 |
+| 4 | [ELMo와 BERT](04-ELMo와-BERT.md) | 문맥 기반 임베딩, MLM과 NSP, 미세조정 및 제거 실험 |
 
 [전체 공부 기록](../../README.md) | [NLP 목차](../nlp/README.md)
