@@ -2,7 +2,7 @@
 
 텍스트 표현과 단어 임베딩부터 순환 신경망, Transformer, BERT의 의미 기반 검색과 GPT의 텍스트 생성까지 정리한다.
 
-[NLP → LLM 핵심 학습 로드맵](../nlp-to-llm/README.md)에서 네 단계의 구조도와 예제를 따라 학습할 수 있다.
+[NLP → LLM 핵심 학습 로드맵](../NLP-TO-LLM/README.md)에서 네 단계의 구조도와 예제를 따라 학습할 수 있다.
 
 ## Day 1. 텍스트 표현과 N-gram
 

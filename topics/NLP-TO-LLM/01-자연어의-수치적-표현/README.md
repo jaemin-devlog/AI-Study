@@ -164,6 +164,6 @@
 
 단어의 의미적 관계를 벡터로 표현할 수 있게 되었지만, 단어의 순서와 이전 단어의 정보는 어떻게 처리할 수 있을까?
 
-→ [STEP 2. 순차 데이터 처리 (RNN · LSTM · GRU · Seq2Seq)](02-sequences/README.md)
+→ [STEP 2. 순차 데이터 처리 (RNN · LSTM · GRU · Seq2Seq)](../02-순차-데이터-처리/README.md)
 
-[과정 목차](README.md)
+[과정 목차](../README.md)
