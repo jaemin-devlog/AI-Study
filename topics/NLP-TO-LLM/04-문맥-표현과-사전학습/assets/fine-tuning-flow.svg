@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="558" viewBox="0 0 900 558" role="img" aria-labelledby="title desc">
+<title id="title">BERT 분류 미세조정 흐름</title><desc id="desc">사전학습된 BERT에 분류 헤드를 추가하고 정답 라벨로 손실을 구해 인코더와 헤드를 함께 갱신한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="556" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="30" y="20" width="840" height="74" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="53" fill="#f4f4f4" font-size="20" font-weight="700">사전학습된 BERT</text><text x="450" y="77" fill="#c9c9c9" font-size="16">일반적인 언어 표현을 학습한 Encoder</text>
+<path d="M 450 94 V 125" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="130" width="840" height="74" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="450" y="163" fill="#1b5143" font-size="20" font-weight="700">분류 Head 추가</text><text x="450" y="187" fill="#305a4d" font-size="16">배송 / 결제 / 환불 점수를 만드는 새 출력층</text>
+<path d="M 450 204 V 235" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="240" width="840" height="74" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="273" fill="#f4f4f4" font-size="20" font-weight="700">라벨이 있는 문의 문장</text><text x="450" y="297" fill="#c9c9c9" font-size="16">문장과 실제 분류를 함께 준비</text>
+<path d="M 450 314 V 345" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="350" width="840" height="74" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="383" fill="#214465" font-size="20" font-weight="700">예측 → Loss → 역전파</text><text x="450" y="407" fill="#305a4d" font-size="16">분류 점수와 정답을 비교</text>
+<path d="M 450 424 V 455" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="460" width="840" height="74" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="493" fill="#f4f4f4" font-size="20" font-weight="700">Fine-tuning</text><text x="450" y="517" fill="#c9c9c9" font-size="16">Encoder와 분류 Head의 가중치 함께 갱신</text>
+</g></svg>

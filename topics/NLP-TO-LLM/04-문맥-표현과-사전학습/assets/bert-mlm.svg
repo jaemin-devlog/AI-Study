@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">MLM 예측 대상의 세 가지 입력 처리</title><desc id="desc">예측 대상으로 선택한 위치를 80퍼센트는 마스크, 10퍼센트는 무작위, 10퍼센트는 원래 토큰으로 두고 원래 토큰을 예측한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="498" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="20" width="850" height="72" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="52" fill="#f4f4f4" font-size="20" font-weight="700">원문</text><text x="450" y="76" fill="#c9c9c9" font-size="16">my dog is cute</text>
+<path d="M 450 92 V 119" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="124" width="850" height="72" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="156" fill="#f4f4f4" font-size="20" font-weight="700">예측 위치 선택</text><text x="450" y="180" fill="#c9c9c9" font-size="16">선택 위치에 원래 토큰 dog를 정답으로 저장</text>
+<path d="M 450 196 V 230" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 170 230 H 730" stroke="#bfc5c3" stroke-width="2"/>
+<path d="M 170 230 V 258" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 450 230 V 258" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 730 230 V 258" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="263" width="290" height="75" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="170" y="296.5" fill="#1b5143" font-size="20" font-weight="700">80% [MASK]</text><text x="170" y="320.5" fill="#305a4d" font-size="16">my [MASK] is cute</text>
+<rect x="320" y="263" width="260" height="75" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="450" y="296.5" fill="#1b5143" font-size="20" font-weight="700">10% 무작위</text><text x="450" y="320.5" fill="#305a4d" font-size="16">my apple is cute</text>
+<rect x="585" y="263" width="290" height="75" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="730" y="296.5" fill="#1b5143" font-size="20" font-weight="700">10% 그대로</text><text x="730" y="320.5" fill="#305a4d" font-size="16">my dog is cute</text>
+<path d="M 170 338 V 370 H 445" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 450 338 V 370" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 730 338 V 370 H 455" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 450 370 V 400" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="405" width="850" height="72" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="437" fill="#214465" font-size="20" font-weight="700">공유 BERT Encoder + MLM Head</text><text x="450" y="461" fill="#305a4d" font-size="16">선택한 위치의 문맥 표현으로 원래 토큰 dog 예측</text>
+</g></svg>

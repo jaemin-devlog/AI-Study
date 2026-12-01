@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="505" viewBox="0 0 900 505" role="img" aria-labelledby="title desc">
+<title id="title">ELMo의 양방향 언어모델 학습</title><desc id="desc">문자 기반 입력 표현을 순방향과 역방향 LSTM이 각각 처리하고 각 방향에서 다음과 이전 토큰을 예측한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="503" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="22" width="850" height="68" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="52" fill="#f4f4f4" font-size="20" font-weight="700">입력 문장</text><text x="450" y="76" fill="#c9c9c9" font-size="16">나는 / 배를 / 먹었다</text>
+<path d="M 450 90 V 120" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="125" width="850" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="156" fill="#f4f4f4" font-size="20" font-weight="700">Character CNN</text><text x="450" y="180" fill="#c9c9c9" font-size="16">각 토큰의 문자로 문맥 독립 입력 표현 생성</text>
+<path d="M 450 195 V 220" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 225 220 H 675" stroke="#bfc5c3" stroke-width="2"/>
+<path d="M 225 220 V 250" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 675 220 V 250" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="255" width="390" height="72" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="225" y="287" fill="#1b5143" font-size="20" font-weight="700">순방향 LSTM 1 → 2층</text><text x="225" y="311" fill="#305a4d" font-size="16">왼쪽부터 읽으며 앞 문맥 반영</text>
+<rect x="480" y="255" width="390" height="72" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="675" y="287" fill="#214465" font-size="20" font-weight="700">역방향 LSTM 1 → 2층</text><text x="675" y="311" fill="#305a4d" font-size="16">오른쪽부터 읽으며 뒤 문맥 반영</text>
+<path d="M 225 327 V 360" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 675 327 V 360" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="365" width="390" height="72" rx="10" fill="#303030" stroke="#454545"/><text x="225" y="397" fill="#f4f4f4" font-size="20" font-weight="700">순방향 언어모델</text><text x="225" y="421" fill="#c9c9c9" font-size="16">현재까지의 토큰으로 다음 토큰 예측</text>
+<rect x="480" y="365" width="390" height="72" rx="10" fill="#303030" stroke="#454545"/><text x="675" y="397" fill="#f4f4f4" font-size="20" font-weight="700">역방향 언어모델</text><text x="675" y="421" fill="#c9c9c9" font-size="16">현재까지의 토큰으로 이전 토큰 예측</text>
+<text x="450" y="481" fill="#c9c9c9" font-size="16">두 방향의 언어모델을 함께 학습 · 각 LSTM 층의 표현을 활용</text>
+</g></svg>

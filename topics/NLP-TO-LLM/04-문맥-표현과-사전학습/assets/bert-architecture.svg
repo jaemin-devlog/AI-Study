@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="570" viewBox="0 0 900 570" role="img" aria-labelledby="title desc">
+<title id="title">BERT의 두 사전학습 출력</title><desc id="desc">문장 쌍의 입력 표현이 공유 인코더를 통과한 뒤 선택 위치는 MLM, CLS 위치는 NSP 헤드에서 각각 예측한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="568" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="30" y="20" width="840" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="51" fill="#f4f4f4" font-size="20" font-weight="700">입력 문장 쌍</text><text x="450" y="75" fill="#c9c9c9" font-size="16">[CLS] my [MASK] is cute [SEP] he likes playing [SEP]</text>
+<path d="M 450 90 V 119" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="124" width="840" height="72" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="156" fill="#f4f4f4" font-size="20" font-weight="700">입력 표현</text><text x="450" y="180" fill="#c9c9c9" font-size="16">Token + Segment + Position Embedding</text>
+<path d="M 450 196 V 225" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="230" width="840" height="78" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="450" y="265" fill="#1b5143" font-size="20" font-weight="700">BERT Encoder</text><text x="450" y="289" fill="#305a4d" font-size="16">Self-Attention으로 입력의 앞뒤 문맥 반영</text>
+<path d="M 450 308 V 334" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 225 334 H 675" stroke="#bfc5c3" stroke-width="2"/>
+<path d="M 225 334 V 365" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 675 334 V 365" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="370" width="390" height="78" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="225" y="405" fill="#214465" font-size="20" font-weight="700">MLM Head</text><text x="225" y="429" fill="#305a4d" font-size="16">선택한 위치의 원래 토큰 예측</text>
+<rect x="480" y="370" width="390" height="78" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="675" y="405" fill="#214465" font-size="20" font-weight="700">NSP Head</text><text x="675" y="429" fill="#305a4d" font-size="16">[CLS]로 문장 쌍의 연결 관계 분류</text>
+<path d="M 225 448 V 473" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 675 448 V 473" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="478" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="225" y="509" fill="#f4f4f4" font-size="20" font-weight="700">MLM 정답</text><text x="225" y="533" fill="#c9c9c9" font-size="16">dog</text>
+<rect x="480" y="478" width="390" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="675" y="509" fill="#f4f4f4" font-size="20" font-weight="700">NSP 정답</text><text x="675" y="533" fill="#c9c9c9" font-size="16">IsNext 또는 NotNext</text>
+</g></svg>

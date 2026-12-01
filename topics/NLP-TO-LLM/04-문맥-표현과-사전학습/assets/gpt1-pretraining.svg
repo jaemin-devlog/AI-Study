@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="535" viewBox="0 0 900 535" role="img" aria-labelledby="title desc">
+<title id="title">GPT-1의 다음 토큰 예측 학습</title><desc id="desc">원본 텍스트에서 입력과 다음 토큰 정답을 만들고 인과 마스크와 출력 헤드를 통해 학습한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="533" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<text x="450" y="35" fill="#eee" font-size="20" font-weight="700">다음 토큰 예측으로 사전학습</text>
+<rect x="30" y="55" width="840" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="84" fill="#f4f4f4" font-size="20" font-weight="700">원본 텍스트</text><text x="450" y="108" fill="#c9c9c9" font-size="16">I / drink / coffee</text>
+<path d="M 450 121 V 145" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="150" width="840" height="70" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="181" fill="#f4f4f4" font-size="20" font-weight="700">입력과 정답 구성</text><text x="450" y="205" fill="#c9c9c9" font-size="16">입력 I / drink    →    정답 drink / coffee</text>
+<path d="M 450 220 V 245" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="250" width="840" height="70" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="450" y="281" fill="#1b5143" font-size="20" font-weight="700">Causal Mask + Transformer</text><text x="450" y="305" fill="#305a4d" font-size="16">각 위치에서 현재와 이전 토큰만 참조</text>
+<path d="M 450 320 V 345" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="350" width="840" height="70" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="381" fill="#214465" font-size="20" font-weight="700">LM Head + Softmax</text><text x="450" y="405" fill="#305a4d" font-size="16">각 위치의 다음 토큰 확률을 정답과 비교</text>
+<path d="M 450 420 V 445" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="450" width="840" height="64" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="478" fill="#f4f4f4" font-size="20" font-weight="700">Loss와 역전파</text><text x="450" y="502" fill="#c9c9c9" font-size="16">학습된 모델 가중치 갱신</text>
+</g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="515" viewBox="0 0 900 515" role="img" aria-labelledby="title desc">
+<title id="title">GPT-1 문장 분류 미세조정</title><desc id="desc">텍스트의 마지막 Extract 위치 표현으로 분류 점수를 만들고 정답으로 분류 헤드와 사전학습 모델을 함께 갱신한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="513" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="30" y="25" width="840" height="68" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="55" fill="#f4f4f4" font-size="20" font-weight="700">정답이 있는 문장</text><text x="450" y="79" fill="#c9c9c9" font-size="16">This movie is great → 긍정</text>
+<path d="M 450 93 V 120" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="125" width="840" height="68" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="155" fill="#f4f4f4" font-size="20" font-weight="700">태스크 입력 구성</text><text x="450" y="179" fill="#c9c9c9" font-size="16">Start / This movie is great / Extract</text>
+<path d="M 450 193 V 220" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="225" width="840" height="68" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="450" y="255" fill="#1b5143" font-size="20" font-weight="700">사전학습된 GPT-1</text><text x="450" y="279" fill="#305a4d" font-size="16">Extract 위치는 앞선 입력을 참조</text>
+<path d="M 450 293 V 320" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="325" width="840" height="68" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="450" y="355" fill="#214465" font-size="20" font-weight="700">마지막 위치의 표현 → 분류 Head</text><text x="450" y="379" fill="#305a4d" font-size="16">긍정 / 부정의 점수 계산</text>
+<path d="M 450 393 V 420" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="425" width="840" height="68" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="455" fill="#f4f4f4" font-size="20" font-weight="700">정답과 비교 후 학습</text><text x="450" y="479" fill="#c9c9c9" font-size="16">분류 Head와 GPT-1 가중치 함께 갱신</text>
+</g></svg>

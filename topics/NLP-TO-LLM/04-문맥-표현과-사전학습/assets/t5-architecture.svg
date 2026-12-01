@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+<title id="title">T5의 Encoder와 Decoder</title><desc id="desc">인코더는 입력을 읽고 디코더는 이전 출력과 인코더 표현을 참조해 텍스트를 생성한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="548" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="24" width="390" height="72" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="56" fill="#f4f4f4" font-size="20" font-weight="700">입력 텍스트</text><text x="220" y="80" fill="#c9c9c9" font-size="16">summarize: 문서 내용</text>
+<rect x="485" y="24" width="390" height="72" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="56" fill="#f4f4f4" font-size="20" font-weight="700">Decoder 입력</text><text x="680" y="80" fill="#c9c9c9" font-size="16">시작 토큰 / 이전 출력 토큰</text>
+<path d="M 220 96 V 125" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 96 V 125" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="130" width="390" height="76" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="220" y="164" fill="#1b5143" font-size="20" font-weight="700">Encoder</text><text x="220" y="188" fill="#305a4d" font-size="16">입력의 양방향 문맥 표현</text>
+<rect x="485" y="130" width="390" height="76" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="680" y="164" fill="#214465" font-size="20" font-weight="700">Masked Self-Attention</text><text x="680" y="188" fill="#305a4d" font-size="16">현재와 이전 출력 위치를 참조</text>
+<path d="M 220 206 V 235" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 206 V 235" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="240" width="390" height="76" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="274" fill="#f4f4f4" font-size="20" font-weight="700">Encoder 출력</text><text x="220" y="298" fill="#c9c9c9" font-size="16">입력 토큰별 문맥 표현</text>
+<rect x="485" y="240" width="390" height="76" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="680" y="274" fill="#214465" font-size="20" font-weight="700">Cross-Attention</text><text x="680" y="298" fill="#305a4d" font-size="16">Decoder의 Q가 Encoder K, V를 참조</text>
+<path d="M 415 278 H 480" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 316 V 345" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="485" y="350" width="390" height="76" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="384" fill="#f4f4f4" font-size="20" font-weight="700">Decoder 출력</text><text x="680" y="408" fill="#c9c9c9" font-size="16">Linear + Softmax로 다음 토큰 예측</text>
+<path d="M 680 426 V 455" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="485" y="460" width="390" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="489" fill="#f4f4f4" font-size="20" font-weight="700">출력 텍스트</text><text x="680" y="513" fill="#c9c9c9" font-size="16">요약문 / 번역문 / 라벨</text>
+</g></svg>

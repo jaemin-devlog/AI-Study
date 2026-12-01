@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="545" viewBox="0 0 900 545" role="img" aria-labelledby="title desc">
+<title id="title">Sentence-BERT의 문장쌍 학습</title><desc id="desc">같은 가중치의 인코더로 두 문장을 각각 처리하고 풀링한 뒤 문장 벡터 관계를 학습한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#bfc5c3" stroke-width="1.6"/></marker></defs>
+<rect x="1" y="1" width="898" height="543" rx="14" fill="#101010" stroke="#444"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" text-anchor="middle">
+<rect x="25" y="22" width="390" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="220" y="51" fill="#f4f4f4" font-size="20" font-weight="700">문장 A</text><text x="220" y="75" fill="#c9c9c9" font-size="16">비밀번호를 잊었어요</text>
+<rect x="485" y="22" width="390" height="66" rx="10" fill="#303030" stroke="#454545"/><text x="680" y="51" fill="#f4f4f4" font-size="20" font-weight="700">문장 B</text><text x="680" y="75" fill="#c9c9c9" font-size="16">비밀번호를 다시 설정하고 싶어요</text>
+<path d="M 220 88 V 117" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 88 V 117" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="122" width="390" height="76" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="220" y="156" fill="#1b5143" font-size="20" font-weight="700">Encoder</text><text x="220" y="180" fill="#305a4d" font-size="16">공유된 BERT 가중치</text>
+<rect x="485" y="122" width="390" height="76" rx="10" fill="#d9ede3" stroke="#93bdb0"/><text x="680" y="156" fill="#1b5143" font-size="20" font-weight="700">Encoder</text><text x="680" y="180" fill="#305a4d" font-size="16">공유된 BERT 가중치</text>
+<path d="M 416 160 H 484" fill="none" stroke="#bfc5c3" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M 220 198 V 227" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 198 V 227" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="232" width="390" height="70" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="220" y="263" fill="#214465" font-size="20" font-weight="700">Pooling</text><text x="220" y="287" fill="#305a4d" font-size="16">토큰별 출력 → 문장 벡터</text>
+<rect x="485" y="232" width="390" height="70" rx="10" fill="#dce8f5" stroke="#93bdb0"/><text x="680" y="263" fill="#214465" font-size="20" font-weight="700">Pooling</text><text x="680" y="287" fill="#305a4d" font-size="16">토큰별 출력 → 문장 벡터</text>
+<path d="M 220 302 V 320 H 450 V 336" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 680 302 V 320 H 450 V 336" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="165" y="340" width="570" height="80" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="376" fill="#f4f4f4" font-size="20" font-weight="700">문장 벡터의 관계</text><text x="450" y="400" fill="#c9c9c9" font-size="16">문장쌍 라벨 또는 유사도와 비교</text>
+<path d="M 450 420 V 449" fill="none" stroke="#bfc5c3" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="165" y="454" width="570" height="68" rx="10" fill="#303030" stroke="#454545"/><text x="450" y="484" fill="#f4f4f4" font-size="20" font-weight="700">Loss → 가중치 갱신</text><text x="450" y="508" fill="#c9c9c9" font-size="16">관계를 반영하는 문장 표현 학습</text>
+</g></svg>
