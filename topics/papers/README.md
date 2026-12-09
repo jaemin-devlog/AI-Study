@@ -10,5 +10,6 @@
 | 4 | [ELMo와 BERT](04-ELMo와-BERT.md) | 문맥 기반 임베딩, MLM과 NSP, 미세조정 및 제거 실험 |
 | 5 | [GPT-1](05-GPT-1.md) | 생성적 사전학습, Decoder-only 구조, 태스크별 미세조정과 실험 |
 | 6 | [T5](06-T5.md) | Text-to-Text, Encoder–Decoder, Span Corruption과 태스크별 미세조정 |
+| 7 | [LoRA](07-LoRA.md) | 저랭크 가중치 변화량, 병렬 순전파, 가중치 병합과 GPT-3 175B 실험 |
 
 [전체 공부 기록](../../README.md) | [NLP 목차](../nlp/README.md)
